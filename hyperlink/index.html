@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halaman Menu</title>
+
+    <style>
+        /* Reset CSS */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Background */
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(
+                135deg,
+                #667eea,
+                #764ba2,
+                #6dd5ed
+            );
+            padding: 20px;
+        }
+
+        /* Container */
+        .container {
+            width: 100%;
+            max-width: 450px;
+        }
+
+        /* Card */
+        .card {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 40px 30px;
+            border-radius: 25px;
+            text-align: center;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+            animation: muncul 0.8s ease;
+        }
+
+        /* Icon */
+        .icon {
+            font-size: 55px;
+            margin-bottom: 15px;
+        }
+
+        /* Judul */
+        h1 {
+            color: #333;
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: #777;
+            font-size: 14px;
+            margin-bottom: 30px;
+        }
+
+        /* Menu */
+        .menu {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        /* Tombol */
+        .btn {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 18px;
+            border-radius: 15px;
+            text-decoration: none;
+            color: white;
+            text-align: left;
+            transition: 0.3s ease;
+        }
+
+        /* Tombol LKPD */
+        .btn-lkpd {
+            background: linear-gradient(135deg, #4776e6, #8e54e9);
+        }
+
+        /* Tombol Aplikasi */
+        .btn-aplikasi {
+            background: linear-gradient(135deg, #11998e, #38ef7d);
+        }
+
+        /* Teks Tombol */
+        .btn h3 {
+            font-size: 16px;
+            margin-bottom: 5px;
+        }
+
+        .btn small {
+            font-size: 11px;
+            opacity: 0.9;
+        }
+
+        /* Panah */
+        .arrow {
+            margin-left: auto;
+            font-size: 25px;
+            transition: 0.3s;
+        }
+
+        /* Hover */
+        .btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .btn:hover .arrow {
+            transform: translateX(5px);
+        }
+
+        /* Footer */
+        footer {
+            margin-top: 35px;
+            font-size: 12px;
+            color: #999;
+        }
+
+        /* Animasi */
+        @keyframes muncul {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 480px) {
+            .card {
+                padding: 30px 20px;
+            }
+
+            h1 {
+                font-size: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="card">
+
+            <div class="icon">🌐</div>
+
+            <h1>Selamat Datang!</h1>
+            <p>Silakan pilih menu yang ingin Anda kunjungi.</p>
+
+            <div class="menu">
+
+                <a href="https://cequinazka-spec.github.io/quinsha/"
+                   class="btn btn-lkpd" target="_blank">
+                    <span>📚</span>
+                    <div>
+                        <h3>Menuju LKPD</h3>
+                        <small>Lembar Kerja Peserta Didik</small>
+                    </div>
+                    <span class="arrow">→</span>
+                </a>
+
+                <a href="https://cequinazka-spec.github.io/Tugas-pa-asep/SmartVoucher/"
+                   class="btn btn-aplikasi" target="_blank">
+                    <span>💻</span>
+                    <div>
+                        <h3>Menuju Aplikasi</h3>
+                        <small>Smart Voucher</small>
+                    </div>
+                    <span class="arrow">→</span>
+                </a>
+
+            </div>
+
+            <footer>
+                © 2026 | Dibuat dengan ❤️
+            </footer>
+
+        </div>
+    </div>
+
+</body>
+</html>
